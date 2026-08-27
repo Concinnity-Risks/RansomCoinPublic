@@ -44,6 +44,7 @@ less Ransomware.csv
 ```
 
 ![Ransomware CSV](/Assets/Images/ransomware.png)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FConcinnity-Risks%2FRansomCoinPublic.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2FConcinnity-Risks%2FRansomCoinPublic?ref=badge_shield)
 
 Currently we are testing for:
 
@@ -108,3 +109,7 @@ We accept anonymous donations towards our software development on this project v
 82XYqsdEi6oCe2Rekg99pCjPxGCyJyNaA9m5R51LqDPgD1PGvS82YA9PUpPL3uXZf4ZZT2DnLBejKCXyk2YbmJUEB6FoTik
 
 ![A QR Code for donating to the software development](https://github.com/Concinnity-Risks/RansomCoinPublic/blob/master/RansomCoinMoneroDonationAddress.png)
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FConcinnity-Risks%2FRansomCoinPublic.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2FConcinnity-Risks%2FRansomCoinPublic?ref=badge_large)
